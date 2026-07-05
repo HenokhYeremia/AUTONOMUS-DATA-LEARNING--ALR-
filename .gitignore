@@ -1,0 +1,47 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+target/
+__pycache__/
+.venv/
+*.egg-info/
+
+# Build outputs
+dist/
+build/
+*.so
+*.dll
+*.dylib
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.local
+
+# Rust
+**/*.rs.bk
+cargo/config.toml
+
+# Python
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.pyc
+
+# TypeScript
+*.tsbuildinfo
+
+# Tauri
+packages/desktop-shell/src-tauri/target/
+
+# Turborepo
+.turbo/

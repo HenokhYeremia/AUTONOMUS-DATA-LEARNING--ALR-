@@ -1,0 +1,20 @@
+{
+  "name": "autonomous-learning-runtime",
+  "version": "0.1.0",
+  "description": "Autonomous Learning Runtime - Cross-language monorepo",
+  "private": true,
+  "workspaces": [
+    "packages/desktop-shell",
+    "packages/rust-core"
+  ],
+  "scripts": {
+    "build": "turbo run build",
+    "test": "turbo run test",
+    "lint": "turbo run lint",
+    "typecheck": "turbo run typecheck",
+    "clean": "pnpm -r exec rm -rf dist target .next .rollup.cache node_modules && rm -rf node_modules .turbo"
+  },
+  "devDependencies": {
+    "turbo": "latest"
+  }
+}

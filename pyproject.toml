@@ -1,0 +1,6 @@
+# Root pyproject.toml — delegates to packages/python-engine/
+[tool.pyright]
+include = ["packages/python-engine"]
+
+[tool.pytest.ini_options]
+testpaths = ["packages/python-engine/tests"]
