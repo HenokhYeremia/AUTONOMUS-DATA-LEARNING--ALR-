@@ -1,0 +1,17 @@
+[package]
+name = 'alr-recovery-manager'
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = 'M20: Failure classification, recovery strategy selection'
+
+[dependencies]
+tokio.workspace = true
+tracing.workspace = true
+serde.workspace = true
+thiserror.workspace = true
+anyhow.workspace = true
+
+[dev-dependencies]
+proptest.workspace = true
+criterion.workspace = true

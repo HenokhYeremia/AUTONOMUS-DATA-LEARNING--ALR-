@@ -1,0 +1,17 @@
+[package]
+name = 'alr-runtime-kernel'
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = 'M15: OEDEO coordination, invariant enforcement'
+
+[dependencies]
+tokio.workspace = true
+tracing.workspace = true
+serde.workspace = true
+thiserror.workspace = true
+anyhow.workspace = true
+
+[dev-dependencies]
+proptest.workspace = true
+criterion.workspace = true

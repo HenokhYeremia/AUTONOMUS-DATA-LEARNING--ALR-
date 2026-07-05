@@ -1,0 +1,17 @@
+[package]
+name = 'alr-arrow-bridge'
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = 'M25: Arrow IPC serialization, tooling integration'
+
+[dependencies]
+tokio.workspace = true
+tracing.workspace = true
+serde.workspace = true
+thiserror.workspace = true
+anyhow.workspace = true
+
+[dev-dependencies]
+proptest.workspace = true
+criterion.workspace = true

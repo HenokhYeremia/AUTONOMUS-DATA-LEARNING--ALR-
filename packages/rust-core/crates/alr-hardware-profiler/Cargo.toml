@@ -1,0 +1,17 @@
+[package]
+name = 'alr-hardware-profiler'
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = 'M07: Hardware discovery, benchmarking, baseline profiling'
+
+[dependencies]
+tokio.workspace = true
+tracing.workspace = true
+serde.workspace = true
+thiserror.workspace = true
+anyhow.workspace = true
+
+[dev-dependencies]
+proptest.workspace = true
+criterion.workspace = true

@@ -1,0 +1,17 @@
+[package]
+name = 'alr-runtime-workspace-manager'
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = 'M24: Phase transitions, session coordination'
+
+[dependencies]
+tokio.workspace = true
+tracing.workspace = true
+serde.workspace = true
+thiserror.workspace = true
+anyhow.workspace = true
+
+[dev-dependencies]
+proptest.workspace = true
+criterion.workspace = true
